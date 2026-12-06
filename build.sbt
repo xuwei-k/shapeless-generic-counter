@@ -137,7 +137,7 @@ lazy val sbtPlugin = projectMatrix
   )
   .dependsOn(core)
 
-val argonaut = "io.github.argonaut-io" %% "argonaut" % "6.3.13"
+val argonaut = "io.github.argonaut-io" %% "argonaut" % "6.3.14"
 
 lazy val compilerPlugin = projectMatrix
   .in(file("compiler-plugin"))
